@@ -1,0 +1,58 @@
+body {
+    background-color: #f0f4f8; /* Светло-серо-голубой */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Центрируем по вертикали */
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calc-box { /* дай этот класс своему div с формой */
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1); /* Мягкая тень */
+    width: 300px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; /* Чтобы padding не увеличивал ширину */
+    font-size: 16px;
+}
+
+/* При клике на поле делаем рамку синей */
+input:focus, select:focus {
+    outline: none;
+    border-color: #4a90e2;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #4a90e2; /* Синий цвет */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #357abd; /* Темнеет при наведении */
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    color: #333;
+}
